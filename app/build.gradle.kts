@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "dev.belalkhan.cutthenoise"
+    namespace = "dev.akhtar.cutthenoise"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.belalkhan.cutthenoise"
+        applicationId = "dev.akhtar.cutthenoise"
         minSdk = 33
         targetSdk = 36
         versionCode = 1

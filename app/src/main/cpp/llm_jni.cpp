@@ -20,7 +20,7 @@ static constexpr int MAX_GEN = 256; // Increased generation limit for full repor
 
 extern "C"
 JNIEXPORT void JNICALL
-Java_dev_belalkhan_cutthenoise_llm_NativeBridge_initModel(
+Java_dev_akhtar_cutthenoise_llm_NativeBridge_initModel(
         JNIEnv * env,
         jobject,
         jstring modelPath
@@ -48,7 +48,7 @@ Java_dev_belalkhan_cutthenoise_llm_NativeBridge_initModel(
 
 extern "C"
 JNIEXPORT jstring JNICALL
-Java_dev_belalkhan_cutthenoise_llm_NativeBridge_runInference(
+Java_dev_akhtar_cutthenoise_llm_NativeBridge_runInference(
         JNIEnv * env,
         jobject,
         jstring prompt,

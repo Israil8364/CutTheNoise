@@ -14,7 +14,7 @@ void ReleaseStringUTFChars(JNIEnv *env, jstring string, const char *chars) {
 
 extern "C"
 JNIEXPORT void JNICALL
-Java_dev_belalkhan_cutthenoise_data_local_llm_NativeLlmBridge_initModel(
+Java_dev_akhtar_cutthenoise_data_local_llm_NativeLlmBridge_initModel(
         JNIEnv *env,
         jobject,
         jstring modelPath
@@ -28,7 +28,7 @@ Java_dev_belalkhan_cutthenoise_data_local_llm_NativeLlmBridge_initModel(
 
 extern "C"
 JNIEXPORT jstring JNICALL
-Java_dev_belalkhan_cutthenoise_data_local_llm_NativeLlmBridge_runInference(
+Java_dev_akhtar_cutthenoise_data_local_llm_NativeLlmBridge_runInference(
         JNIEnv *env,
         jobject,
         jstring prompt,

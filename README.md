@@ -89,7 +89,7 @@ Dark mode, smooth animations, and a design that doesn't hurt your eyes. Built wi
 
 1. Clone this repo
 ```bash
-git clone https://github.com/yourusername/CutTheNoise.git
+git clone https://github.com/Israil8364/CutTheNoise.git
 ```
 
 2. **Download and add the model file** (see above - seriously, don't skip this!)
@@ -133,7 +133,7 @@ Key things I learned:
 - Memory management is crucial - LLMs are heavy
 - Error handling is super important (models can fail to load)
 
-Want to see how it all works? I made a full tutorial on my YouTube channel: [Simplified Coding](https://www.youtube.com/@SimplifiedCoding). Check it out if you want to build your own local LLM Android app.
+Want to see how it all works? Check out the source code if you want to build your own local LLM Android app.
 
 ## Project Structure
 
@@ -172,7 +172,7 @@ MIT License - do whatever you want with this code. Build something cool and let 
 
 ## Connect
 
-- YouTube: [Simplified Coding](https://www.youtube.com/@SimplifiedCoding)
+
 - Questions? Open an issue, I'll try to help
 
 ---

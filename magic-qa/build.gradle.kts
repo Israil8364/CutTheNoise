@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.belalkhan.cutthenoise.magicqa"
+    namespace = "dev.akhtar.cutthenoise.magicqa"
     targetProjectPath = ":app"
     compileSdk = 36
 
